@@ -1,0 +1,196 @@
+---
+layout: null
+permalink: /axiom-trade-vs-bullx-photon-2027/
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Axiom Trade vs BullX &amp; Photon 2027: Fee Comparison (Code thanks)</title>
+<meta name="description" content="Compare Axiom Trade vs BullX &amp; Photon in 2027 on one Solana order or a round trip. Model the thanks discount separately from cashback, priority fees and tips.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://goatwelldon3.github.io/axiom-fee-notes/axiom-trade-vs-bullx-photon-2027/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Axiom Trade vs BullX &amp; Photon 2027: Fee Comparison (Code thanks)">
+<meta property="og:description" content="Compare Axiom Trade vs BullX &amp; Photon in 2027 on one Solana order or a round trip. Model the thanks discount separately from cashback, priority fees and tips.">
+<meta property="og:url" content="https://goatwelldon3.github.io/axiom-fee-notes/axiom-trade-vs-bullx-photon-2027/">
+<meta name="theme-color" content="#192c4f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which terminal has the lowest base rate in this comparison?","acceptedAnswer":{"@type":"Answer","text":"All three publish a 1% base platform fee for Solana spot trades. The 0.90% Axiom figure assumes a valid referral. Account-specific discounts, cashback and route costs can change the final comparison."}},{"@type":"Question","name":"Is a faster trade necessarily cheaper?","acceptedAnswer":{"@type":"Answer","text":"No. A priority fee or tip can increase the cost. Compare the final token amount, elapsed confirmation time and total charges under similar conditions before drawing a conclusion."}},{"@type":"Question","name":"How do cashback and an invite discount differ?","acceptedAnswer":{"@type":"Answer","text":"The invite reduces the Axiom spot fee at signup. Rank cashback is a separate volume-based reward. Use the actual credit in Rewards and avoid subtracting cashback a second time from a net rate."}}]}</script>
+<style>
+:root{color-scheme:light;--paper:#f6f6f1;--ink:#142826;--dim:#4e625f;--line:#ced8d3;--focus:#815400;--blue:#075c53;--glow:#b6f3ab;--card:#103732;--font:ui-monospace,Consolas,monospace}
+*{box-sizing:border-box}
+body{font:1.05rem/1.62 system-ui,-apple-system,sans-serif;color:var(--ink);background:var(--paper);margin:0}
+main,footer,.mast{width:min(1100px,91%);margin:auto}
+.mast{padding:1.25rem 0;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:1rem;justify-content:space-between;flex-wrap:wrap}
+.mast a{text-decoration:none}
+a{color:var(--blue);text-underline-offset:4px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+.skip{position:absolute;left:-200vw}.skip:focus{top:8px;left:8px;padding:.5rem;background:white;z-index:3}
+.brand{display:flex;gap:.68rem;align-items:center;letter-spacing:-.05em;font-weight:770;line-height:1.15;font-size:1.18rem}
+.mark{display:flex;align-items:flex-end;gap:3px;padding:7px 8px;background:var(--card);width:34px;height:34px;border-radius:9px}
+.mark i{background:var(--glow);width:4px;height:44%;border-radius:4px}.mark i+i{height:95%}.mark i+i+i{height:72%}
+.mast a,.overline,dt,.tiny{font-family:var(--font);font-size:.8rem;font-weight:600}
+.overline,dt,.tiny{letter-spacing:.09em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1fr minmax(340px,.82fr);gap:clamp(1.9rem,5vw,5.4rem);padding:clamp(2rem,5vw,4.8rem) 0;align-items:center}
+.overline{color:var(--blue);margin:0 0 1rem}
+h1,h2,h3,p,figure,dl,dd{margin:0}
+h1,h2,h3{line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.25rem,4.2vw,3.36rem);letter-spacing:-.054em;font-weight:765}
+h2{font-size:clamp(1.6rem,2.6vw,2.05rem);letter-spacing:-.042em;margin-bottom:1rem}
+h3{font-size:1.14rem;margin-bottom:.42rem;letter-spacing:-.021em;line-height:1.3}
+.lead{margin:1.3rem 0;line-height:1.48;font-size:clamp(1.08rem,1.65vw,1.28rem)}
+.small{font-size:.91rem;color:var(--dim);line-height:1.52}
+.small+.small{margin-top:.6rem}
+code{font:600 .96em var(--font);color:var(--blue);background:#dceee3;padding:.08em .21em;border-radius:.23em}
+.calc{background:var(--card);color:white;padding:clamp(1.3rem,3vw,2.2rem);border-radius:1.45rem;box-shadow:0 14px 28px #1428260e;font-variant-numeric:tabular-nums}
+.calc h2{font-size:1.55rem;letter-spacing:-.025em}
+.calc .tiny{color:var(--glow)}
+.calc label:not(.switch){display:block;margin-bottom:.4rem;color:white;font-size:.93rem}
+input,button{font:inherit;color:inherit}
+input[type=number]{width:100%;min-width:0;display:block;font:600 1.52rem var(--font);border:1px solid #a6bdbb;outline-offset:2px;padding:.78rem;border-radius:.6rem;background:#ffffff0a}
+.calc :focus-visible{outline-color:var(--glow)}
+.controls{display:flex;gap:.55rem;flex-wrap:wrap;margin:.75rem 0}
+button{padding:.4rem .8rem;background:transparent;font-size:.88rem;cursor:pointer;border:1px solid #a8bcb7;border-radius:2rem;min-height:38px}
+button:hover,button:focus-visible{background:var(--glow);color:var(--card)}
+.calc .caption{font-size:.85rem;color:#c8dcd7;line-height:1.5;margin-top:1.1rem}
+.calc .message{color:#ffdfa9;font-size:.87rem}.message:not(:empty){margin-top:.65rem}
+output{display:block;margin-top:1.25rem}
+.row{display:flex;align-items:baseline;justify-content:space-between;gap:.55rem;flex-wrap:wrap}
+.row strong{font-family:var(--font);font-weight:600}
+.chart[hidden]{display:none}.chart{display:grid;gap:1rem}
+.bar{height:8px;background:#ffffff25;border-radius:1rem;overflow:hidden;margin-top:.3rem}
+.bar span{display:block;height:100%;background:#b5cbcb;border-radius:inherit}
+.accent,.row .accent{color:var(--glow)}
+.accent .bar span{background:var(--glow)}
+.takeaway{padding-top:.75rem;border-top:1px solid #ffffff50;font-size:1.12rem}
+section.block{padding:clamp(1.9rem,4vw,3rem) 0;border-top:1px solid var(--line)}
+.block>p{max-width:74ch}
+p+p{margin-top:1rem}
+.split{display:grid;grid-template-columns:.83fr 1.17fr;gap:1rem 3.5rem}
+.split>div{min-width:0}
+ol{list-style:decimal-leading-zero;padding-left:2rem;margin:0}
+li{padding-left:.4rem}li+li{margin-top:.7rem}
+li::marker{font:600 .92rem var(--font);color:var(--blue)}
+.faq article+article{margin-top:1.25rem;padding-top:1.25rem;border-top:1px dotted #aabeb6}
+table{margin-top:1.45rem;width:100%;border-collapse:collapse;text-align:left;background:white;border-radius:12px;overflow:hidden}
+th,td{padding:1rem 1.15rem;border-bottom:1px solid var(--line);vertical-align:top;font-size:.98rem}
+td:first-child{width:20%;font-weight:650}
+th{color:white;background:var(--card);font-weight:600}
+tbody tr:last-child td{border:0}
+td:before{display:none}
+footer{border-top:1px solid var(--line);padding:2rem 0}
+footer nav{display:flex;flex-wrap:wrap;gap:.6rem 1.3rem;font-size:.96rem}
+footer .small{margin-top:1.15rem}
+@media(max-width:850px){.hero,.split{grid-template-columns:minmax(0,1fr)}.hero{gap:1.6rem}.calc{max-width:100%}.split{gap:.45rem}.hero>div{max-width:68ch}}
+@media(max-width:650px){.mast{gap:.72rem}.mast a{font-size:.75rem}.mast .brand{font-size:1.05rem}table,tbody,tr,td{display:block}thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}td{padding:.26rem 1rem;border:0}tr{padding:.5rem 0 .8rem;border-bottom:1px solid var(--line)}tr:last-child{border:0}td:first-child{width:auto}td:before{display:block;content:attr(data-label);font:600 .74rem/1.7 var(--font);text-transform:uppercase;letter-spacing:.03rem;color:var(--dim)}.row{font-size:.98rem}}
+@media(prefers-reduced-motion:no-preference){.bar span{animation:appear .48s ease-out;transform-origin:left}@keyframes appear{from{transform:scaleX(0)}to{transform:scaleX(1)}}}
+@media print{.controls,.skip,.mast a{display:none}.calc,th{print-color-adjust:exact}.hero,.split{display:block}.calc{margin-top:1rem;break-inside:avoid}}
+:root{--ink:#17243d;--blue:#304b88;--card:#192c4f;--glow:#bfe1ff;--dim:#4a586a;--line:#ccd7e2;--paper:#f3f6f9}code{background:#dce7f7}.switch{display:flex;align-items:center;gap:.5rem;font-size:.95rem;cursor:pointer}.switch input{accent-color:var(--glow);width:1.2rem;height:1.2rem;margin:0}.switch:has(:checked){color:var(--glow)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to article</a>
+<header class="mast"><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>Spot fee notes</div><a href="../axiom-trade-invite-code-2027/">Open the USD calculator →</a></header>
+<main id="main">
+<article>
+<div class="hero">
+<div>
+<p class="overline">Solana · Order costs</p>
+<h1>Axiom Trade vs BullX &amp; Photon 2027: Fee Comparison (Code thanks)</h1>
+<p class="lead">In this 2027 Axiom Trade vs BullX &amp; Photon comparison, a valid <code>thanks</code> referral cuts Axiom’s standard 1% spot fee to 0.90% before rank cashback.</p>
+<p class="small"><strong>Last verified: December 2026 (2027 Terms)</strong><br>This comparison uses the schedules available in December. Rates and referral eligibility may change. Review each terminal’s current quote before trading in 2027.</p>
+<p class="small">I publish independently and do not represent Axiom. This page includes my Axiom referral code. I may earn a share of eligible trading fees.</p>
+</div>
+<section class="calc" aria-labelledby="panel">
+<h2 id="panel">Compare fees in SOL</h2>
+<label for="amount">Order value per side in SOL</label>
+<input type="number" inputmode="decimal" required min="0.001" max="100000" step="0.001" value="5" id="amount" autocomplete="off" aria-describedby="message note">
+<p id="message" role="alert" class="message"></p>
+<div class="controls" role="group" aria-label="SOL presets">
+<button type="button" data-value="1">1 SOL</button>
+<button type="button" data-value="5">5 SOL</button>
+<button type="button" data-value="20">20 SOL</button>
+</div>
+<label class="switch"><input type="checkbox" id="both"> Include an equal-value sale</label>
+<div id="results" class="chart" role="status" aria-live="polite" aria-atomic="true">
+<span class="tiny" id="scope">One side</span>
+<div class="accent"><div class="row"><span>Axiom · with referral</span><strong id="cost0">0.045 SOL</strong></div><div class="bar" aria-hidden="true"><span style="width:90%"></span></div></div>
+<div><div class="row"><span>BullX Neo · base</span><strong id="cost1">0.05 SOL</strong></div><div class="bar" aria-hidden="true"><span style="width:100%"></span></div></div>
+<div><div class="row"><span>Photon · base</span><strong id="cost2">0.05 SOL</strong></div><div class="bar" aria-hidden="true"><span style="width:100%"></span></div></div>
+<div class="row takeaway"><span>Gap vs either base</span><strong id="delta" class="accent">0.005 SOL</strong></div>
+</div>
+<p class="caption" id="note">The two-side example uses the same value for the buy and sell. All estimates exclude cashback, network costs, tips, slippage and other promotions.</p>
+<noscript><p>The example above is fixed. Enable JavaScript to change the amount.</p></noscript>
+</section>
+</div>
+<section class="block">
+<h2>The 0.005 SOL question</h2>
+<p>A 5 SOL buy costs 0.05 SOL in platform fees at each published 1% base rate. A valid Axiom referral brings its fee to 0.045 SOL. That puts the difference at 0.005 SOL on the buy.</p><p><strong>Compare the amount that would actually arrive.</strong> If one route adds an extra 0.005 SOL in tips or price impact, it can absorb the whole fee difference on this order. Compare quotes for the same token, size and time. No execution speed was measured here.</p>
+<table aria-label="Solana platform fees compared">
+<thead><tr><th scope="col">Code</th><th scope="col">Verified Benefit</th><th scope="col">How to Claim</th></tr></thead>
+<tbody>
+<tr><td data-label="Code">Axiom · <code>thanks</code></td><td data-label="Verified Benefit">The 10% referral reduction converts the 1% spot rate to 0.90% before cashback.</td><td data-label="How to Claim">Use Axiom’s optional invite field during registration. Verify the rate on your account.</td></tr>
+<tr><td data-label="Code">BullX Neo · base</td><td data-label="Verified Benefit">The SOL fee guide lists 1% on buys and sells.</td><td data-label="How to Claim">Use the displayed BullX quote for your own account. This comparison excludes its promotions.</td></tr>
+<tr><td data-label="Code">Photon · base</td><td data-label="Verified Benefit">The Solana schedule shows a 1% charge on each side.</td><td data-label="How to Claim">Check the fee and any priority settings on Photon. The Axiom referral is separate.</td></tr>
+</tbody>
+</table>
+</section>
+<section class="block split">
+<div><h2>If you select Axiom</h2><p>You can compare the published fees without creating an account. These signup steps apply only to the Axiom column.</p></div>
+<div><ol><li>Check that your browser shows <strong>axiom.trade</strong> and open <strong>Sign Up</strong>.</li>
+<li>Pick a registration method, then expand <strong>Invite code (optional)</strong>.</li>
+<li>If you choose this referral, enter all six lowercase letters of <code>thanks</code>.</li>
+<li>Check the code before submitting. After signup, compare the actual spot fee with the estimate above.</li></ol><p class="small" style="margin-top:1.1rem"><strong>Security.</strong> Use only the terminal’s own signup form. The text code needs no signature or seed phrase. Decline any request to send funds to unlock an invite.</p></div>
+</section>
+<section class="block split faq">
+<div><h2>Comparing the quotes</h2></div>
+<div><article><h3>Which terminal has the lowest base rate in this comparison?</h3><p>All three publish a 1% base platform fee for Solana spot trades. The 0.90% Axiom figure assumes a valid referral. Account-specific discounts, cashback and route costs can change the final comparison.</p></article>
+<article><h3>Is a faster trade necessarily cheaper?</h3><p>No. A priority fee or tip can increase the cost. Compare the final token amount, elapsed confirmation time and total charges under similar conditions before drawing a conclusion.</p></article>
+<article><h3>How do cashback and an invite discount differ?</h3><p>The invite reduces the Axiom spot fee at signup. Rank cashback is a separate volume-based reward. Use the actual credit in Rewards and avoid subtracting cashback a second time from a net rate.</p></article></div>
+</section>
+</article>
+</main>
+<footer>
+<nav aria-label="Sources">
+<strong>Sources</strong>
+<a href="https://axiom.trade/docs/getting-started/fees/axiom-fees">Axiom fees</a>
+<a href="https://axiom.trade/docs/getting-started/signup">Axiom signup and security</a>
+<a href="https://bullx.gitbook.io/bullx-neo-docs/fees-and-gas">BullX Neo fees</a>
+<a href="https://pies-organization.gitbook.io/photon-trading/photon-on-sol/photon-fees-sol">Photon SOL fees</a>
+</nav>
+<p class="small">For the code spelling and registration steps, see <a href="https://axiomtradeinvitecode.com/" rel="sponsored nofollow">the invitation walkthrough</a>. Enter the code only on the official Axiom site.</p>
+<p class="small">Affiliate disclosure: This guide contains an affiliate code | Crypto trading involves risk | Not financial advice.</p>
+</footer>
+<script>
+(() => {
+  'use strict';
+  const amount = document.getElementById('amount');
+  const sides = document.getElementById('both');
+  const results = document.getElementById('results');
+  const error = document.getElementById('message');
+  const money = new Intl.NumberFormat('en-US', {maximumFractionDigits:6,minimumFractionDigits:2});
+  const fmt = n => money.format(n) + ' SOL';
+  function draw(){
+    const ok = amount.validity.valid && Number.isFinite(amount.valueAsNumber);
+    amount.setAttribute('aria-invalid', String(!ok));
+    results.hidden = !ok;
+    error.textContent = ok ? '' : 'Enter 0.001 to 100,000 SOL with up to three decimal places.';
+    if (!ok) return;
+    const volume = amount.valueAsNumber * (sides && sides.checked ? 2 : 1);
+    const costs = [9,10,10];
+    costs.forEach((k, i) => {document.getElementById('cost' + i).textContent = fmt(volume * k / 1000);});
+    document.getElementById('delta').textContent = fmt(volume / 1000);
+    document.getElementById('scope').textContent = sides.checked ? 'Buy + sale, equal values' : 'One side';
+  }
+  document.querySelectorAll('button[data-value]').forEach(btn => {
+    btn.addEventListener('click', () => {amount.value = btn.dataset.value;draw();});
+  });
+  amount.addEventListener('input',draw);
+  if (sides) sides.addEventListener('change',draw);
+  draw();
+})();
+</script>
+</body>
+</html>
